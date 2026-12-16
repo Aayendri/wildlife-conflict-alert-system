@@ -1,0 +1,5 @@
+person
+elephant
+wild_boar
+cattle
+dog

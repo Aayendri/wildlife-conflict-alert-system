@@ -1,0 +1,31 @@
+
+project:
+  name: "Wildlife Conflict Alert System"
+  version: "1.0"
+
+paths:
+  data: "data"
+  raw: "data/raw"
+  processed: "data/processed"
+  annotations: "data/annotations"
+  models: "models"
+  outputs: "outputs"
+
+detection:
+  model: "yolo"
+  confidence_threshold: 0.50
+  iou_threshold: 0.45
+  image_size: 640
+
+tracking:
+  enabled: true
+  max_disappeared: 30
+
+alerts:
+  enabled: true
+  save_detection_images: true
+  log_events: true
+
+camera:
+  source: 0
+  night_mode: false
