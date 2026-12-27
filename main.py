@@ -153,9 +153,9 @@ if uploaded_file is not None:
                 results = model.predict(
                     source=image_array,
                     conf=confidence,
-                    classes=target_ids,
+                    imgsz=960,
                     verbose=False
-                )
+     )
 
                 result = results[0]
 
